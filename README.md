@@ -55,6 +55,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 2109 | Adding Spaces to a String | Medium | [Python](2109-adding-spaces-to-a-string.py) |
 | 606 | Construct String from Binary Tree | Medium | [Python](606-construct-string-from-binary-tree.py) |
 | 677 | Map Sum Pairs | Medium | [Python](677-map-sum-pairs.py) |
+| 676 | Implement Magic Dictionary | Medium | [Python](676-implement-magic-dictionary.py) |
 | 59 | Spiral Matrix II | Medium | [Python](59-spiral-matrix-ii.py) |
 | 3723 | Maximize Sum of Squares of Digits | Medium | [Python](3723-maximize-sum-of-squares-of-digits.py) |
 | 784 | Letter Case Permutation | Medium | [Python](784-letter-case-permutation.py) |
@@ -147,6 +148,7 @@ python 1405-longest-happy-string.py
 python 2109-adding-spaces-to-a-string.py
 python 606-construct-string-from-binary-tree.py
 python 677-map-sum-pairs.py
+python 676-implement-magic-dictionary.py
 python 59-spiral-matrix-ii.py
 python 3723-maximize-sum-of-squares-of-digits.py
 python 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py
@@ -827,6 +829,13 @@ Group each value by its diagonal index, `row + column`. Visit rows from bottom t
 - **Time:** O(N), where N is the total number of elements
 - **Auxiliary space:** O(N) for the diagonal groups and result
 
+
+### 676 — Implement Magic Dictionary
+
+Store the dictionary words. For each search, compare only words with the same length and count character positions that differ. Return true as soon as exactly one position differs; stop checking a word once more than one difference is found.
+
+- **Time:** O(D × L) per search, where D is the number of dictionary words and L is the maximum word length
+- **Auxiliary space:** O(1) per search, excluding the stored dictionary
 
 ### 3346 — Maximum Frequency of an Element After Performing Operations I
 
