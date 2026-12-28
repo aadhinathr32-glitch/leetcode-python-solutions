@@ -97,6 +97,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 73 | Set Matrix Zeroes | Medium | [Python](73-set-matrix-zeroes.py) |
 | 2429 | Minimize XOR | Medium | [Python](2429-minimize-xor.py) |
 | 3346 | Maximum Frequency of an Element After Performing Operations I | Medium | [Python](3346-maximum-frequency-of-an-element-after-performing-operations-i.py) |
+| 2275 | Largest Combination With Bitwise AND Greater Than Zero | Medium | [Python](2275-largest-combination-with-bitwise-and-greater-than-zero.py) |
 
 ## How to run
 
@@ -157,6 +158,7 @@ python 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-
 python 3649-number-of-perfect-pairs.py
 python 2947-count-beautiful-substrings-i.py
 python 3346-maximum-frequency-of-an-element-after-performing-operations-i.py
+python 2275-largest-combination-with-bitwise-and-greater-than-zero.py
 ```
 
 
@@ -852,6 +854,13 @@ Sort the array and use binary search to find elements within k of each possible 
 
 - **Time:** O(n log n + V log n + U log n), where V is the value range considered and U is the number of distinct values
 - **Auxiliary space:** O(U) for the frequency counter
+
+### 2275 — Largest Combination With Bitwise AND Greater Than Zero
+
+For a combination to have a bitwise AND greater than zero, all selected numbers must share at least one set bit. Count how many candidates contain each of the 24 possible bit positions (the maximum candidate is at most 10^7). The largest count is the maximum valid combination size.
+
+- **Time:** O(24 × n), effectively O(n)
+- **Auxiliary space:** O(1)
 
 ## Goal
 
