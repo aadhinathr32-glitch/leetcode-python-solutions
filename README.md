@@ -56,6 +56,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 606 | Construct String from Binary Tree | Medium | [Python](606-construct-string-from-binary-tree.py) |
 | 677 | Map Sum Pairs | Medium | [Python](677-map-sum-pairs.py) |
 | 676 | Implement Magic Dictionary | Medium | [Python](676-implement-magic-dictionary.py) |
+| 2115 | Find All Possible Recipes from Given Supplies | Medium | [Python](2115-find-all-possible-recipes-from-given-supplies.py) |
 | 59 | Spiral Matrix II | Medium | [Python](59-spiral-matrix-ii.py) |
 | 3723 | Maximize Sum of Squares of Digits | Medium | [Python](3723-maximize-sum-of-squares-of-digits.py) |
 | 784 | Letter Case Permutation | Medium | [Python](784-letter-case-permutation.py) |
@@ -149,6 +150,7 @@ python 2109-adding-spaces-to-a-string.py
 python 606-construct-string-from-binary-tree.py
 python 677-map-sum-pairs.py
 python 676-implement-magic-dictionary.py
+python 2115-find-all-possible-recipes-from-given-supplies.py
 python 59-spiral-matrix-ii.py
 python 3723-maximize-sum-of-squares-of-digits.py
 python 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py
@@ -829,6 +831,13 @@ Group each value by its diagonal index, `row + column`. Visit rows from bottom t
 - **Time:** O(N), where N is the total number of elements
 - **Auxiliary space:** O(N) for the diagonal groups and result
 
+
+### 2115 — Find All Possible Recipes from Given Supplies
+
+Use topological sorting with a queue. Count the number of ingredients required by each recipe, and map each ingredient to the recipes that depend on it. Start the queue with the initial supplies. Whenever an ingredient becomes available, reduce the remaining count for each dependent recipe. When a recipe reaches zero, add it to the answer and queue it as a newly available ingredient. Recipes in unresolved dependency cycles are never added.
+
+- **Time:** O(V + E), where V is the number of supplies and recipes, and E is the total number of ingredient dependencies
+- **Auxiliary space:** O(V + E) for the dependency map, remaining counts, queue, and result
 
 ### 676 — Implement Magic Dictionary
 
