@@ -99,6 +99,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 3346 | Maximum Frequency of an Element After Performing Operations I | Medium | [Python](3346-maximum-frequency-of-an-element-after-performing-operations-i.py) |
 | 2275 | Largest Combination With Bitwise AND Greater Than Zero | Medium | [Python](2275-largest-combination-with-bitwise-and-greater-than-zero.py) |
 | 306 | Additive Number | Medium | [Python](306-additive-number.py) |
+| 833 | Find And Replace in String | Medium | [Python](833-find-and-replace-in-string.py) |
 
 ## How to run
 
@@ -161,6 +162,7 @@ python 2947-count-beautiful-substrings-i.py
 python 3346-maximum-frequency-of-an-element-after-performing-operations-i.py
 python 2275-largest-combination-with-bitwise-and-greater-than-zero.py
 python 306-additive-number.py
+python 833-find-and-replace-in-string.py
 ```
 
 
@@ -881,3 +883,11 @@ Use the first row and first column as marker storage instead of allocating separ
 
 - **Time:** O(m × n)
 - **Auxiliary space:** O(1)
+
+
+### 833 — Find And Replace in String
+
+Sort the replacement operations by their indices in the original string. For each operation, check whether its source matches the original substring at that index. If it matches, append the untouched portion before it and then the target, advancing the pointer past the replaced source. If it does not match, skip it without moving the pointer. Finally, append the remaining original suffix. Since the replacements do not overlap, sorting preserves the correct original-string positions.
+
+- **Time:** O(k log k + n), for sorting the operations and building the result
+- **Auxiliary space:** O(n + k), for the sorted operations and result
