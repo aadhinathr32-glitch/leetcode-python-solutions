@@ -81,13 +81,18 @@ if __name__ == "__main__":
     assert result.isLeaf is True
     assert result.val is True
 
-    # Four resulting True leaves are compressed into one True leaf.
+    # Two valid internal trees combine into four True leaves,
+    # which are compressed into one True leaf.
     tree1 = Node(
         False, False,
         Node(True, True), Node(True, True),
+        Node(False, True), Node(False, True)
+    )
+    tree2 = Node(
+        False, False,
+        Node(False, True), Node(False, True),
         Node(True, True), Node(True, True)
     )
-    tree2 = Node(False, True)
     result = solution.intersect(tree1, tree2)
     assert result.isLeaf is True
     assert result.val is True
