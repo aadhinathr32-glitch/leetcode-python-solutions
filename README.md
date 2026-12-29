@@ -98,6 +98,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 2429 | Minimize XOR | Medium | [Python](2429-minimize-xor.py) |
 | 3346 | Maximum Frequency of an Element After Performing Operations I | Medium | [Python](3346-maximum-frequency-of-an-element-after-performing-operations-i.py) |
 | 2275 | Largest Combination With Bitwise AND Greater Than Zero | Medium | [Python](2275-largest-combination-with-bitwise-and-greater-than-zero.py) |
+| 306 | Additive Number | Medium | [Python](306-additive-number.py) |
 
 ## How to run
 
@@ -159,6 +160,7 @@ python 3649-number-of-perfect-pairs.py
 python 2947-count-beautiful-substrings-i.py
 python 3346-maximum-frequency-of-an-element-after-performing-operations-i.py
 python 2275-largest-combination-with-bitwise-and-greater-than-zero.py
+python 306-additive-number.py
 ```
 
 
@@ -861,6 +863,13 @@ For a combination to have a bitwise AND greater than zero, all selected numbers 
 
 - **Time:** O(24 × n), effectively O(n)
 - **Auxiliary space:** O(1)
+
+### 306 — Additive Number
+
+Try every valid split for the first two numbers, rejecting multi-digit numbers that begin with zero. Then repeatedly add the previous two numbers and check whether the resulting digit string matches the next part of the input. The addition is performed digit by digit on strings, so the solution does not depend on fixed-width integer limits. A sequence is valid only if it consumes the entire input and contains at least three numbers.
+
+- **Time:** O(n³) in the worst case, including the digit-by-digit additions across all candidate splits
+- **Auxiliary space:** O(n) for the generated sum strings
 
 ## Goal
 
