@@ -102,6 +102,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 833 | Find And Replace in String | Medium | [Python](833-find-and-replace-in-string.py) |
 | 2007 | Find Original Array From Doubled Array | Medium | [Python](2007-find-original-array-from-doubled-array.py) |
 | 4090 | Count Magical Substring Pairs I | Medium | [Python](4090-count-magical-substring-pairs-i.py) |
+| 558 | Logical OR of Two Binary Grids Represented as Quad-Trees | Medium | [Python](558-logical-or-of-two-binary-grids-represented-as-quad-trees.py) |
 
 ## How to run
 
@@ -167,6 +168,7 @@ python 306-additive-number.py
 python 833-find-and-replace-in-string.py
 python 2007-find-original-array-from-doubled-array.py
 python 4090-count-magical-substring-pairs-i.py
+python 558-logical-or-of-two-binary-grids-represented-as-quad-trees.py
 ```
 
 
@@ -911,3 +913,11 @@ For each split position, count all left substrings ending at the split by their 
 
 - **Time:** O(n²), since each split scans its left and right portions once
 - **Auxiliary space:** O(26), effectively O(1), for the character frequencies and distinct-count totals
+
+
+### 558 — Logical OR of Two Binary Grids Represented as Quad-Trees
+
+Apply the shortcuts of the logical OR operation: if either node is a True leaf, the combined region is True; if one node is a False leaf, the other node can be reused. When both nodes are internal, recursively combine their four corresponding quadrants. After combining them, compress the result into a single leaf if all four children are leaves with the same value.
+
+- **Time:** O(m), where m is the total number of nodes visited across the two quad-trees
+- **Auxiliary space:** O(h), where h is the maximum recursion depth
