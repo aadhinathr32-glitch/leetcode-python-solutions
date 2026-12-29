@@ -101,6 +101,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 306 | Additive Number | Medium | [Python](306-additive-number.py) |
 | 833 | Find And Replace in String | Medium | [Python](833-find-and-replace-in-string.py) |
 | 2007 | Find Original Array From Doubled Array | Medium | [Python](2007-find-original-array-from-doubled-array.py) |
+| 4090 | Count Magical Substring Pairs I | Medium | [Python](4090-count-magical-substring-pairs-i.py) |
 
 ## How to run
 
@@ -165,6 +166,7 @@ python 2275-largest-combination-with-bitwise-and-greater-than-zero.py
 python 306-additive-number.py
 python 833-find-and-replace-in-string.py
 python 2007-find-original-array-from-doubled-array.py
+python 4090-count-magical-substring-pairs-i.py
 ```
 
 
@@ -901,3 +903,11 @@ First reject an odd-length input, since every original value must have exactly o
 
 - **Time:** O(n log n), for sorting the values and processing the frequency map
 - **Auxiliary space:** O(n), for the frequency map and result
+
+
+### 4090 — Count Magical Substring Pairs I
+
+For each split position, count all left substrings ending at the split by their number of distinct characters. Then scan right substrings starting immediately after the split, maintaining their distinct-character count. For each right substring, add the number of left substrings with the same count. Fixed-size frequency arrays work because the string contains only lowercase English letters.
+
+- **Time:** O(n²), since each split scans its left and right portions once
+- **Auxiliary space:** O(26), effectively O(1), for the character frequencies and distinct-count totals
