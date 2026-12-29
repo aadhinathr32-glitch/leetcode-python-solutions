@@ -100,6 +100,7 @@ A collection of LeetCode solutions in Python and SQL, with explanations, complex
 | 2275 | Largest Combination With Bitwise AND Greater Than Zero | Medium | [Python](2275-largest-combination-with-bitwise-and-greater-than-zero.py) |
 | 306 | Additive Number | Medium | [Python](306-additive-number.py) |
 | 833 | Find And Replace in String | Medium | [Python](833-find-and-replace-in-string.py) |
+| 2007 | Find Original Array From Doubled Array | Medium | [Python](2007-find-original-array-from-doubled-array.py) |
 
 ## How to run
 
@@ -163,6 +164,7 @@ python 3346-maximum-frequency-of-an-element-after-performing-operations-i.py
 python 2275-largest-combination-with-bitwise-and-greater-than-zero.py
 python 306-additive-number.py
 python 833-find-and-replace-in-string.py
+python 2007-find-original-array-from-doubled-array.py
 ```
 
 
@@ -891,3 +893,11 @@ Sort the replacement operations by their indices in the original string. For eac
 
 - **Time:** O(k log k + n), for sorting the operations and building the result
 - **Auxiliary space:** O(n + k), for the sorted operations and result
+
+
+### 2007 — Find Original Array From Doubled Array
+
+First reject an odd-length input, since every original value must have exactly one doubled partner. Count the values with a frequency map, then process the numbers in ascending order. For each still-available value, require an available occurrence of its double; add the value to the original array and decrement both counts. Processing smaller values first prevents a number from being incorrectly consumed as the double of a larger value. Zero is handled by requiring two available zeroes.
+
+- **Time:** O(n log n), for sorting the values and processing the frequency map
+- **Auxiliary space:** O(n), for the frequency map and result
